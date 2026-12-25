@@ -39,7 +39,7 @@ type connector interface {
 }
 
 // Redis is a Redis client representing a pool of zero or more underlying connections.
-// It's saafe for concurrent use by multiple goroutines.
+// It's safe for concurrent use by multiple goroutines.
 type Redis struct {
 	client connector
 	name   string

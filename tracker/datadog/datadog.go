@@ -87,7 +87,7 @@ func (dd *Datadog) Track(payload interface{}) ([]byte, error) {
 	var buffer []byte
 	buffer, err := json.Marshal(payload)
 	if err != nil {
-		return nil, errors.Wrap(err, "failed unmarshal")
+		return nil, errors.Wrap(err, "failed to marshal")
 	}
 
 	reader := bytes.NewReader(buffer)
